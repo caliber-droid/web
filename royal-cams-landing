@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Cams - Live Cam Shows</title>
+    <meta name="description" content="Thousands of local cam models ready to seduce and entertain through live cam shows. Join Royal Cams today!">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide React Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#ec4899',
+                            600: '#db2777',
+                        },
+                        secondary: {
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .icon {
+            width: 1em;
+            height: 1em;
+            stroke-width: 2;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-purple-900 via-pink-800 to-red-900">
+    <!-- Header -->
+    <header class="relative z-10 px-4 py-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-12 h-12 bg-gradient-to-r from-pink-500 to-purple-600 rounded-full flex items-center justify-center">
+                    <svg class="icon text-white" data-lucide="crown"></svg>
+                </div>
+                <h1 class="text-2xl font-bold text-white">Royal Cams</h1>
+            </div>
+            <button class="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white px-6 py-2 rounded-full font-semibold transition-all duration-300 transform hover:scale-105">
+                Join Now
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative px-4 py-16">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-5xl lg:text-6xl font-bold text-white leading-tight">
+                            Experience the <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400">Royal</span> Treatment
+                        </h1>
+                        <p class="text-xl text-gray-200 leading-relaxed">
+                            Join thousands of members enjoying live cam shows with local models who are ready to seduce and entertain you 24/7.
+                        </p>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white mb-1">10,000+</div>
+                            <div class="text-sm text-gray-300">Active Models</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white mb-1">50+</div>
+                            <div class="text-sm text-gray-300">New Models Daily</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white mb-1">24/7</div>
+                            <div class="text-sm text-gray-300">Live Entertainment</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white mb-1">100%</div>
+                            <div class="text-sm text-gray-300">Real & Local</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <a href="https://t.acrsmartcam.com/253172/4152?bo=2779,2778,2777,2776,2775&popUnder=true&aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="inline-block bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+                        <div class="flex items-center space-x-2">
+                            <span>Start Watching Now - It's Free!</span>
+                            <svg class="icon w-5 h-5 transition-transform duration-300" data-lucide="arrow-right"></svg>
+                        </div>
+                    </a>
+
+                    <p class="text-sm text-gray-400">
+                        Freemium access • No credit card required • Thousands of models online now
+                    </p>
+                </div>
+
+                <!-- Hero Image/Video Placeholder -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-pink-400 to-purple-600 rounded-3xl p-1 shadow-2xl">
+                        <div class="bg-gray-900 rounded-2xl aspect-video flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                            <div class="relative z-10 text-center text-white">
+                                <svg class="icon w-20 h-20 mx-auto mb-4 text-pink-400" data-lucide="play"></svg>
+                                <p class="text-lg font-semibold">Live Models Online Now</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-yellow-400 text-black px-4 py-2 rounded-full font-bold shadow-lg">
+                        <span class="flex items-center">
+                            <svg class="icon w-5 h-5 mr-1" data-lucide="star"></svg>
+                            Premium Quality
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="px-4 py-16 bg-black/20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">
+                    Why Choose <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-400">Royal Cams</span>?
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Our platform offers the ultimate adult entertainment experience with features designed to maximize your enjoyment
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                    <div class="text-pink-400 mb-4">
+                        <svg class="icon w-8 h-8" data-lucide="users"></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Thousands of Local Models</h3>
+                    <p class="text-gray-300">Connect with real cam models in your area ready to entertain and seduce</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                    <div class="text-pink-400 mb-4">
+                        <svg class="icon w-8 h-8" data-lucide="play"></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Live Shows</h3>
+                    <p class="text-gray-300">Public, private, and group shows available 24/7</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                    <div class="text-pink-400 mb-4">
+                        <svg class="icon w-8 h-8" data-lucide="gift"></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Daily Token Bonuses</h3>
+                    <p class="text-gray-300">Get rewarded with free tokens every day to enjoy more shows</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300 border border-white/20">
+                    <div class="text-pink-400 mb-4">
+                        <svg class="icon w-8 h-8" data-lucide="crown"></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Royal Cams Queen</h3>
+                    <p class="text-gray-300">Help your favorite model become the next Royal Cams Queen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="px-4 py-16">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-4xl font-bold text-white">
+                        Exclusive Member Benefits
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <svg class="icon w-6 h-6 text-pink-400 mt-1 flex-shrink-0" data-lucide="heart"></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-white">Daily Token Bonuses</h3>
+                                <p class="text-gray-300">Get free tokens every day to enjoy more private shows</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <svg class="icon w-6 h-6 text-purple-400 mt-1 flex-shrink-0" data-lucide="crown"></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-white">Royal Cams Queen Competition</h3>
+                                <p class="text-gray-300">Vote for your favorite models and help them win exclusive prizes</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <svg class="icon w-6 h-6 text-blue-400 mt-1 flex-shrink-0" data-lucide="users"></svg>
+                            <div>
+                                <h3 class="text-xl font-semibold text-white">Growing Community</h3>
+                                <p class="text-gray-300">Dozens of new models join every month, expanding our catalog daily</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-pink-500/20 to-purple-600/20 rounded-3xl p-8 border border-white/20">
+                    <div class="space-y-4">
+                        <h3 class="text-2xl font-bold text-white">Ready to Join?</h3>
+                        <p class="text-gray-300">
+                            Sign up today and get instant access to thousands of live cam models. 
+                            It's completely free to start watching!
+                        </p>
+                        <a href="https://t.acrsmartcam.com/253172/4152?bo=2779,2778,2777,2776,2775&popUnder=true&aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="w-full bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white px-6 py-3 rounded-full font-semibold transition-all duration-300 flex items-center justify-center space-x-2">
+                            <span>Get Started Now</span>
+                            <svg class="icon w-5 h-5" data-lucide="chevron-right"></svg>
+                        </a>
+                        <p class="text-sm text-gray-400 text-center">
+                            No credit card required • Freemium access available
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-4 py-8 border-t border-white/20">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="flex items-center justify-center space-x-3 mb-4">
+                <svg class="icon w-6 h-6 text-pink-400" data-lucide="crown"></svg>
+                <span class="text-white font-bold text-xl">Royal Cams</span>
+            </div>
+            <p class="text-gray-400 mb-4">
+                The premier destination for live cam entertainment with local models
+            </p>
+            <div class="text-sm text-gray-500">
+                © 2024 Royal Cams. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Add hover effect for CTA button
+        const ctaButton = document.querySelector('a[href*="acrsmartcam"]');
+        if (ctaButton) {
+            ctaButton.addEventListener('mouseenter', () => {
+                const arrow = ctaButton.querySelector('[data-lucide="arrow-right"]');
+                if (arrow) {
+                    arrow.style.transform = 'translateX(4px)';
+                }
+            });
+            ctaButton.addEventListener('mouseleave', () => {
+                const arrow = ctaButton.querySelector('[data-lucide="arrow-right"]');
+                if (arrow) {
+                    arrow.style.transform = 'translateX(0)';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
